@@ -1,5 +1,13 @@
 # Hermes Artifact Relay
 
+> [!WARNING]
+> **Archived on December 13, 2026.** This project is no longer maintained.
+> No further updates, security fixes, or support are planned.
+> The source code and existing releases remain available. Forks are welcome.
+>
+> The documentation below is preserved for reference. Descriptions of the managed beta,
+> pricing, and support reflect the project at the time of release. They do not indicate current availability.
+
 A standalone, standard-library-only Hermes Agent plugin that publishes private Markdown or standalone HTML and reads original source through a bearer-authenticated Artifact Relay API.
 
 **Artifact Relay service:** [source, self-hosting, and Star on GitHub](https://github.com/eloktev/artifact-relay) · [project page](https://eloktev.github.io/artifact-relay/)
